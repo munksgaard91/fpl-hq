@@ -1474,6 +1474,11 @@
     "removed": false,
     "name": "Graham"
   },
+  "676": {
+    "team": 9,
+    "removed": false,
+    "name": "G. Pickford"
+  },
   "250": {
     "team": 10,
     "removed": false,
@@ -3373,5 +3378,10 @@
     "team": 20,
     "removed": false,
     "name": "Proctor"
+  },
+  "677": {
+    "team": 20,
+    "removed": false,
+    "name": "Jones"
   }
 }
