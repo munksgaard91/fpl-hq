@@ -30,10 +30,25 @@ TEAM_NAMES = {
 }
 
 
-def fetch_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "drafthq-bot/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+def fetch_json(url, attempts=4):
+    """GET JSON with retries. FPL occasionally answers 403/429/5xx to GitHub's runner IPs."""
+    import time
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept": "application/json",
+    }
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code not in (403, 429, 500, 502, 503, 504) or i == attempts - 1:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if i == attempts - 1:
+                raise
+        time.sleep(5 * (i + 1))
 
 
 def load_state():
@@ -1257,4 +1272,9 @@ def post_to_discord(gw, standings_lines, best_line, worst_line, bench_line, disc
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (urllib.error.URLError, TimeoutError) as e:
+        # Temporary FPL/network trouble: next hourly run retries; state is untouched.
+        print(f"FPL API unavailable, skipping this run: {e!r}", file=sys.stderr)
+        sys.exit(0)
