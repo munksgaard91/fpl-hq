@@ -1624,6 +1624,11 @@
     "removed": false,
     "name": "Kaiser"
   },
+  "680": {
+    "team": 10,
+    "removed": false,
+    "name": "Casey"
+  },
   "240": {
     "team": 11,
     "removed": false,
@@ -2359,6 +2364,11 @@
     "removed": false,
     "name": "Chambers"
   },
+  "682": {
+    "team": 14,
+    "removed": false,
+    "name": "Ndiaye"
+  },
   "155": {
     "team": 15,
     "removed": false,
@@ -2694,6 +2704,11 @@
     "removed": false,
     "name": "Obi"
   },
+  "683": {
+    "team": 16,
+    "removed": false,
+    "name": "Armer"
+  },
   "405": {
     "team": 17,
     "removed": false,
@@ -2863,6 +2878,11 @@
     "team": 17,
     "removed": false,
     "name": "Thompson"
+  },
+  "681": {
+    "team": 17,
+    "removed": false,
+    "name": "Bernardinho Cá"
   },
   "167": {
     "team": 18,
