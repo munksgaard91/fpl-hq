@@ -1349,6 +1349,11 @@
     "removed": false,
     "name": "Osorio"
   },
+  "686": {
+    "team": 8,
+    "removed": false,
+    "name": "Benetton"
+  },
   "21": {
     "team": 9,
     "removed": false,
@@ -2709,6 +2714,11 @@
     "removed": false,
     "name": "Armer"
   },
+  "684": {
+    "team": 16,
+    "removed": false,
+    "name": "Munro"
+  },
   "405": {
     "team": 17,
     "removed": false,
@@ -3413,5 +3423,10 @@
     "team": 20,
     "removed": false,
     "name": "Jones"
+  },
+  "685": {
+    "team": 20,
+    "removed": false,
+    "name": "Whittaker"
   }
 }
