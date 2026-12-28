@@ -984,6 +984,11 @@
     "removed": false,
     "name": "Subuloye"
   },
+  "690": {
+    "team": 6,
+    "removed": false,
+    "name": "Watson"
+  },
   "91": {
     "team": 7,
     "removed": false,
@@ -1353,6 +1358,11 @@
     "team": 8,
     "removed": false,
     "name": "Benetton"
+  },
+  "691": {
+    "team": 8,
+    "removed": false,
+    "name": "Benamar"
   },
   "21": {
     "team": 9,
@@ -2184,6 +2194,11 @@
     "removed": false,
     "name": "Bahoya"
   },
+  "687": {
+    "team": 13,
+    "removed": false,
+    "name": "Mills"
+  },
   "350": {
     "team": 14,
     "removed": false,
@@ -2373,6 +2388,11 @@
     "team": 14,
     "removed": false,
     "name": "Ndiaye"
+  },
+  "688": {
+    "team": 14,
+    "removed": false,
+    "name": "Wright"
   },
   "155": {
     "team": 15,
@@ -3253,6 +3273,11 @@
     "team": 19,
     "removed": false,
     "name": "Gunter"
+  },
+  "689": {
+    "team": 19,
+    "removed": false,
+    "name": "Knightbridge"
   },
   "501": {
     "team": 20,
