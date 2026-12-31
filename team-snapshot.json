@@ -989,6 +989,11 @@
     "removed": false,
     "name": "Watson"
   },
+  "693": {
+    "team": 6,
+    "removed": false,
+    "name": "Ezenwata"
+  },
   "91": {
     "team": 7,
     "removed": false,
@@ -1858,6 +1863,11 @@
     "team": 11,
     "removed": false,
     "name": "Mouzakitis"
+  },
+  "692": {
+    "team": 11,
+    "removed": false,
+    "name": "Robinson"
   },
   "259": {
     "team": 12,
@@ -3453,5 +3463,15 @@
     "team": 20,
     "removed": false,
     "name": "Whittaker"
+  },
+  "694": {
+    "team": 20,
+    "removed": false,
+    "name": "Kindon"
+  },
+  "695": {
+    "team": 20,
+    "removed": false,
+    "name": "Scott"
   }
 }
